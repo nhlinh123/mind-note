@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# All hidden files and directories
+.*
+
+# Except for the gitignore file itself
+!.gitignore
+
+# Optional: Add common build/temp folders if needed
+dist/
+build/
+.DS_Store
+_bmad
+GEMINI.md
